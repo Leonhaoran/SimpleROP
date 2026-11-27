@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# 调试与运行产物
+core
+core.*
+payload
+payload.bin
+in.bin
+pattern.txt
+.gdb_history
+
+# 编译中间产物
+*.o
+*.d
+a.out
+
+# 交付物：视频、报告成品不入库
+*.mp4
+*.pdf
+*.docx
+
+# 编辑器
+.vscode/
+.idea/
+.DS_Store
