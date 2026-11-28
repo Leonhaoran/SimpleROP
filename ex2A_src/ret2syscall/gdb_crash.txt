@@ -1,0 +1,6 @@
+no system, no shellcode. build execve by ROP
+bye
+
+Program received signal SIGSEGV, Segmentation fault.
+0x62616162 in ?? ()
+eip            0x62616162          0x62616162
