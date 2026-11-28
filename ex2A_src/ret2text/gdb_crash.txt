@@ -1,0 +1,10 @@
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+There is something amazing here, do you know anything?
+Maybe I will tell you next time !
+
+Program received signal SIGSEGV, Segmentation fault.
+0x62616162 in ?? ()
+eip            0x62616162          0x62616162
+esp            0xffffcaf0          0xffffcaf0
+ebp            0x6261617a          0x6261617a
